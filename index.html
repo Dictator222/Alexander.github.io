@@ -22,7 +22,7 @@
 <body>
 <main>
   <h1>Athena</h1>
-  <p class="sub">A personal study assistant. Privacy policy, last updated November 29, 2026.</p>
+  <p class="sub">A personal study assistant. Privacy policy, last updated November 30, 2026.</p>
 
   <p>Athena is a personal desktop app built by one student for their own use. It is not a
   public service, it has no website accounts, and it does not show ads or sell anything.
@@ -44,9 +44,18 @@
       sorting your email are saved in files on that PC only. There is no Athena server.</li>
     <li><strong>Anthropic (Claude AI).</strong> To sort an email, Athena sends its sender, subject and text
       (cut to the first 3,000 characters) to Anthropic's Claude API. To write the daily briefing, it
-      sends that day's calendar events and email summaries. Anthropic processes this to produce the
+      sends that day's calendar events and email summaries. When the student chats with Athena
+      (on the computer or through Telegram), their messages and any calendar or email details
+      Athena looks up to answer are sent too. Anthropic processes this to produce the
       answer and does not use API data to train its models. See
       <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</li>
+    <li><strong>Telegram (optional).</strong> If the student chooses to talk to Athena from their phone,
+      their messages and Athena's replies, the daily briefing, and urgent-email alerts are sent
+      through Telegram's servers to the student's own private chat with Athena's bot. These can include
+      calendar details and short email summaries (alerts can be set to show only the sender and urgency).
+      Telegram bot chats are not end-to-end encrypted. Athena only answers the student's own Telegram
+      account and ignores everyone else. Voice notes are turned into text on the student's computer. See
+      <a href="https://telegram.org/privacy">Telegram's privacy policy</a>.</li>
     <li><strong>Nobody else.</strong> Your data is not sold, shared, or used for advertising.</li>
   </ul>
 
@@ -59,7 +68,10 @@
   <h2>Removing access</h2>
   <p>You can stop Athena from accessing your Google account at any time at
   <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-  Deleting Athena's folder from your computer deletes everything it has saved.</p>
+  Deleting Athena's folder from your computer deletes everything it has saved.
+  Telegram briefings and alerts can be switched off in Athena's settings; deleting the bot with
+  Telegram's @BotFather ends the Telegram connection entirely. Past messages can be deleted from
+  the chat in Telegram.</p>
 
   <h2>Contact</h2>
   <p>Questions can be sent to the support email shown on Athena's Google sign-in screen.</p>
